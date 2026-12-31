@@ -187,3 +187,14 @@ animation: flutuar 2s ease-in-out infinite alternate;
 header h1 {
 animation: brilhar 3s infinite;
 }
+
+
+#versoes {
+max-width: 600px;
+margin: 0 auto;
+padding: 24px;
+}
+
+#versoes a {
+color: #24DDFF;
+}
