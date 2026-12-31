@@ -1,0 +1,154 @@
+/* Minha paleta (análoga, azul e roxo)
+azul royal   #2453FF  links
+azul céu     #2498FF  linhas da tabela
+índigo       #422CFF  cabeçalho da tabela
+ciano        #24DDFF  títulos
+violeta      #8224FF  bordas
+Apoio: azul-noite #0B0E26 (fundo) e branco-gelo #E9ECFF (texto e cartões)
+*/
+
+body {
+  background-color: #0B0E26;
+  color: #E9ECFF;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: left;
+  background: url("fundo.svg") center / cover;
+  text-shadow: 0 2px 8px #0B0E26;
+  padding: 80px 16px;
+  position: relative;
+  box-shadow: 0 2px 5px #00000080, 0 8px 20px #2453FF30;
+}
+
+h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 40px;
+  color: #24DDFF;
+}
+
+h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 28px;
+  color: #24DDFF;
+}
+
+
+.projeto {
+  background-color: #E9ECFF;
+  color: #0B0E26;
+  border: 2px solid #8224FF;
+  border-radius: 12px;
+  padding: 16px;
+  margin: 16px;
+    box-shadow: 0 10px 10px #9f6fec55;
+
+}
+
+#projetos {
+background-color: #0B0E26;
+opacity: 1;
+background: repeating-linear-gradient(0deg, rgba(59, 130, 246, 0.35) 0px, rgba(59, 130, 246, 0.35) 1px, transparent 1px, transparent 32px),
+    repeating-linear-gradient(90deg, rgba(6, 182, 212, 0.35) 0px, rgba(6, 182, 212, 0.35) 1px, transparent 1px, transparent 32px) #0A0E16;
+    background-size: 24px 24px;text-align: center;
+padding: 24px;
+
+}
+
+th {
+  background-color: #422CFF;
+  color: #FFFFFF;
+  padding: 12px;
+}
+
+td {
+  background-color: #E9ECFF;
+  color: #0B0E26;
+  border: 1px solid #2498FF;
+  padding: 12px;
+}
+
+/* Estilo para links dentro do elemento aside, para eventual link invisível */
+aside a {
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+img {
+  width: 100%;
+  height: auto;
+      box-shadow: 0 10px 10px #9f6fec55;
+
+}
+
+footer {
+  padding: 16px;
+  text-align: center;
+}
+
+
+#cartoes {
+  display: grid;
+  gap: 30px;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+aside {
+  position: fixed;
+  top: 10px; 
+  right: 10px;
+  padding: 10px;
+  background-color: #0B0E26;
+  border-radius: 12px;
+      box-shadow: 0 10px 10px #9f6fec55;
+
+}
+
+nav ul {
+  list-style: none;
+  text-align: center;
+  padding: 5px
+}
+
+#habilidades {
+  padding: 24px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  background-color: #0B0E26;
+}
+#rotina {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  padding: 24px;
+}
+.forma {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+}
+
+.ciano   { background-color: #24DDFF; }
+.azul    { background-color: #2498FF; }
+.violeta { background-color: #8224FF; }
+
+.circulo   { border-radius: 50%; }
+.triangulo { clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+.hexagono  { clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%); }
+.anel      { border: 8px solid #24DDFF; border-radius: 50%; }
+
+.f1 { top: 5%;    left: 5%; }
+.f2 { top: 5%;    right: 8%; }
+.f3 { bottom: 5%; left: 10%; }
+.f4 { bottom: 5%; right: 10%; }
+.f5 { top: 5%;    left: 45%; }
+.f6 { bottom: 3%; left: 48%; }

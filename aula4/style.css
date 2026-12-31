@@ -1,0 +1,66 @@
+/* Minha paleta (análoga, azul e roxo)
+azul royal   #2453FF  links
+azul céu     #2498FF  linhas da tabela
+índigo       #422CFF  cabeçalho da tabela
+ciano        #24DDFF  títulos
+violeta      #8224FF  bordas
+Apoio: azul-noite #0B0E26 (fundo) e branco-gelo #E9ECFF (texto e cartões)
+*/
+
+body {
+  background-color: #0B0E26;
+  color: #E9ECFF;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+
+}
+
+header {
+  text-align: center;
+}
+
+h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 40px;
+  color: #24DDFF;
+}
+
+h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 28px;
+  color: #24DDFF;
+}
+
+
+.projeto {
+  background-color: #E9ECFF;
+  color: #0B0E26;
+  border: 2px solid #8224FF;
+  border-radius: 12px;
+  padding: 16px;
+  margin: 16px;
+}
+
+#projetos {
+  background-color: #151A40;
+  padding: 24px;
+}
+
+th {
+  background-color: #422CFF;
+  color: #FFFFFF;
+  padding: 12px;
+}
+
+td {
+  background-color: #E9ECFF;
+  color: #0B0E26;
+  border: 1px solid #2498FF;
+  padding: 12px;
+}
+
+/* Estilo para links dentro do elemento aside, para eventual link invisível */
+aside a{
+  color: #E5F0FE;
+}
